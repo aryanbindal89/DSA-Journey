@@ -1,4 +1,4 @@
-package basic.Basic_Package;
+package basic.Basic_Package.Array_list;
 import java.util.ArrayList;  // --> Convert an array to ArrayList in Java
 import java.util.Scanner; // --> Import the Scanner class to read input from the user
 
