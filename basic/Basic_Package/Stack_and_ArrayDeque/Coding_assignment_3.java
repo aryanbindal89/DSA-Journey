@@ -27,3 +27,6 @@ public class Coding_assignment_3 {
         sc.close();
     }
 }
+
+//Time Complexity: o(n)
+//Space Complexity: o(n)
